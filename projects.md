@@ -7,6 +7,9 @@ permalink: /projects/
 # Projects
 
 View current and former projects below:
+## PhD Research
+- [Biosolids: Long-Term Applications and Cover Crop Grazing in Dryland Grain Systems]({{ site.baseurl }}/phd-research/biosolids/)
+
 ## Masters Research
 - [Soil Taxonomy]({{ site.baseurl }}/masters-research/soil-taxonomy/)
 - [Soil Sampling (Single Point vs Composite)]({{ site.baseurl }}/masters-research/soil-sampling/)

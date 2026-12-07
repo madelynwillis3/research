@@ -9,14 +9,16 @@ permalink: /about/
 </div>
 
 
-I am a recent M.S. graduate in crop and soil sciences from the University of Georgia. My research primarily focuses on digital soil mapping where I look at soil nutrient and landscape connections. By using advanced geospatial techniques, my work aims to understand soil connections and their implications for precision agriculture and sustainable land management strategies.
+I am a Ph.D. student in Soil Science at Washington State University, based at the Northwestern Washington Research and Extension Center (NWREC) in the Soil Health Lab under Dr. Deirdre LaHue. My Ph.D. research focuses on dryland applications of biosolids for circular sustainability, compared with less sustainable fertilizers and management practices. I also study how cover cropping and grazing interact with biosolids applications.
+
+Before WSU, I earned my M.S. in Crop and Soil Sciences from the University of Georgia, where my research focused on digital soil mapping of soil nutrient and landscape connections in the southeastern Coastal Plain, with implications for precision agriculture and sustainable land management.
 
 ### Contact:
-<p>Email: <a href="mailto:madelyn.willis@gmail.com">madelyn.willis@gmail.com</a></p>
+<p>Email: <a href="mailto:madelyn.willis@wsu.edu">madelyn.willis@wsu.edu</a> · <a href="mailto:madelyn.willis@gmail.com">madelyn.willis@gmail.com</a></p>
 
 ### Links:
 - [LinkedIn](https://linkedin.com/in/madelyn-willis-36a466158/)
-- [UGA Pedology Lab Page](https://pedology.uga.edu/)
+- [UGA Pedology Lab Page](https://pedology.uga.edu/) (M.S.)
 
 ### CV:
 -  [Curriculum Vitae](https://madelynwillis3.github.io/research/about/cv/).
