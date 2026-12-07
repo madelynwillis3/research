@@ -18,6 +18,8 @@ I also have an interactive map of my soil taxonomy research that can be viewed [
 ---
 
 ### About Me
+Agriculture faces a growing challenge: meeting the global demand for food while protecting the soils we all depend on. My goal is to bring together my passions for soils, GIS, coding, and statistics to build sustainable solutions for a better future.
+
 Links, bio, and CV [here](/research/about/).
 
 ---
