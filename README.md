@@ -18,7 +18,7 @@ I also have an interactive map of my soil taxonomy research that can be viewed [
 ---
 
 ### About Me
-Agriculture faces a growing challenge: meeting the global demand for food while protecting the soils we all depend on. Rising to it means developing and adopting sustainable practices that can support today's needs and tomorrow's, while healing soils damaged by past practices. My goal is to bring together my passions for soils, GIS, coding, and statistics to build sustainable solutions for a better future.
+Agriculture faces a growing challenge: meeting the global demand for food while protecting the soils we all depend on. My goal is to bring together my passions for soils, GIS, coding, and statistics to build sustainable solutions for a better future.
 
 Links, bio, and CV [here](/research/about/).
 
