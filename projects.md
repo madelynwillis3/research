@@ -7,6 +7,9 @@ permalink: /projects/
 # Projects
 
 View current and former projects below:
+## PhD Research
+- [Dryland Biosolids Applications for Circular Sustainability]({{ site.baseurl }}/phd-research/)
+
 ## Masters Research
 - [Soil Taxonomy]({{ site.baseurl }}/masters-research/soil-taxonomy/)
 - [Soil Sampling (Single Point vs Composite)]({{ site.baseurl }}/masters-research/soil-sampling/)
