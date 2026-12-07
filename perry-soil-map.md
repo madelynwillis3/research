@@ -782,7 +782,7 @@ permalink: /perry-soil-map/
         return `
           <div class="legend-item ${isActive ? 'active' : ''} ${state.activeSeries && !isActive ? 'dimmed' : ''}" data-series="${esc(series)}" onclick="selectSeries('${series.replace(/'/g, "\\'")}')">
             <span class="legend-swatch circle" style="background:${seriesColors[series] || '#777'}"></span>
-            <span>${seriesHTML(series)} (${counts[series]})</span>
+            <span>${esc(series)} (${counts[series]})</span>
           </div>`;
       });
       sections.push(`
