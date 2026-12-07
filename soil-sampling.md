@@ -11,3 +11,12 @@ In addition to sampling type, this chapter evaluated how nutrient estimates diff
 
 ### Key Findings
 Composite sampling had the lowest coefficient of variation (CV) and showed stronger spatial correlation than single-point sampling. Composite sampling is recommended for general soil fertility assessment in southeastern fields. For other uses, such as toxin monitoring, which requires more specific, localized sampling, single-point sampling may still be more appropriate.
+
+<div style="text-align: center; margin: 1.5rem 0;">
+  <a href="{{ '/images/soil_sampling_sp_vs_composite.png' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/soil_sampling_sp_vs_composite.png' | relative_url }}" alt="Three panels of boxplots comparing single-point and composite soil samples for calcium, potassium, LBC, magnesium, manganese, phosphorus, pH, and zinc" style="max-width: 100%; border-radius: 8px;">
+  </a>
+  <p style="font-size: 0.9rem; color: #555; margin-top: 0.4rem; text-align: left;">
+    <strong>Single-point vs. composite soil sampling.</strong> Left: paired single-point samples (SP A and SP B) collected 10 m apart at four pooled forage sites. Middle: the mean of the forage single-point samples compared with composite samples (0–10 cm). Right: single-point compared with composite samples on Perry cropland (0–15 cm, n = 136 paired locations). Each panel shows Ca, K, LBC, Mg, Mn, P, pH, and Zn. Significance is from paired Wilcoxon signed-rank tests with Benjamini–Hochberg adjustment (ns = not significant; * p &lt; 0.05; ** p &lt; 0.01; *** p &lt; 0.001). Click the figure to view it full size.
+  </p>
+</div>
