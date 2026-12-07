@@ -18,7 +18,7 @@ I also have an interactive map of my soil taxonomy research that can be viewed [
 ---
 
 ### About Me
-My research goal is to use my coding, statistics, and GIS skills to work toward solutions in the increasingly challenging world of agriculture, where sustainability and healing our soils are top priorities.
+My research goal is to apply coding, statistics, and GIS to develop practical solutions for an increasingly challenging agricultural world, with sustainability and restoring soil health as top priorities.
 
 Links, bio, and CV [here](/research/about/).
 
