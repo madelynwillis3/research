@@ -11,7 +11,7 @@ Ph.D. Student, Washington State University, Soil Science
 [madelyn.willis@wsu.edu](mailto:madelyn.willis@wsu.edu) · [madelyn.willis@gmail.com](mailto:madelyn.willis@gmail.com)
 
 ## Education
-Washington State University – Doctor of Philosophy in Soil Science, in progress
+Washington State University – Doctor of Philosophy in Soil Science, November 2026 to present
 - Soil Health Lab, Northwestern Washington Research and Extension Center (NWREC)
 - Major Advisor: Dr. Deirdre LaHue
 - Research: Dryland biosolids applications for circular sustainability, with cover cropping and grazing effects
@@ -34,7 +34,7 @@ University of Georgia – Bachelor of Science in Environmental Science, Fall 202
   - Performed analytical and field work using R.S imagery and spatial data
 - Graduate Research Assistant, Pedology Lab - University of Georgia - Fall 2024 to Summer 2026
   - Conducted M.S. thesis research: Digital Soil Mapping in the U.S. Southern Coastal Plain
-- Graduate Researcher, Soil Health Lab - Washington State University (NWREC) - Present
+- Graduate Researcher, Soil Health Lab - Washington State University (NWREC) - November 2026 to Present
   - Ph.D. research on dryland biosolids applications, cover cropping, and grazing
 
 ## Skills & Expertise
