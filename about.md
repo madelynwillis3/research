@@ -18,6 +18,7 @@ Before WSU, I earned my M.S. in Crop and Soil Sciences from the University of Ge
 
 ### Links:
 - [LinkedIn](https://linkedin.com/in/madelyn-willis-36a466158/)
+- [WSU Soil Health Lab: Biosolids Research](https://labs.wsu.edu/soilhealth-nwrec/home-page/research-projects/research-biosolids/) (Ph.D.)
 - [UGA Pedology Lab Page](https://pedology.uga.edu/) (M.S.)
 
 ### CV:
