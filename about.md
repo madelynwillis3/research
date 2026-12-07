@@ -13,6 +13,9 @@ I am a Ph.D. student in Soil Science at Washington State University, based at th
 
 Before WSU, I earned my M.S. in Crop and Soil Sciences from the University of Georgia, where my research focused on digital soil mapping of soil nutrient and landscape connections in the southeastern Coastal Plain, with implications for precision agriculture and sustainable land management.
 
+### Research Interests:
+My research goal is to use my coding, statistics, and GIS skills to work toward solutions in the increasingly challenging world of agriculture, where sustainability and healing our soils are top priorities.
+
 ### Contact:
 <p>Email: <a href="mailto:madelyn.willis@wsu.edu">madelyn.willis@wsu.edu</a> · <a href="mailto:madelyn.willis@gmail.com">madelyn.willis@gmail.com</a></p>
 
